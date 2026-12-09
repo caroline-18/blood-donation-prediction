@@ -4,6 +4,10 @@
 
 LifePulse explores the historical UCI Blood Transfusion Service Center benchmark through interactive exploratory analysis, model comparison, interpretability and threshold diagnostics. It is an educational research application, not a clinical decision system or a tool for assessing real donors.
 
+## 🚀 Live Demo
+
+[![Launch LifePulse](https://img.shields.io/badge/Live_Demo-Launch_LifePulse-8B1538?style=for-the-badge&logo=streamlit&logoColor=white)](https://lifepulse-analytics.streamlit.app/)
+
 ## Run locally or deploy
 
 ```bash
